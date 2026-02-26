@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { label: "Services", href: "#services" },
   { label: "How It Works", href: "#how-it-works" },
+  { label: "Why Us", href: "#why-us" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -13,9 +14,9 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-hero/80 backdrop-blur-xl border-b border-hero-foreground/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-card/80 backdrop-blur-xl border-b border-border">
       <div className="container flex items-center justify-between h-16 px-4 md:px-8">
-        <a href="#" className="font-display text-xl font-bold text-hero-foreground tracking-tight">
+        <a href="#" className="font-display text-xl font-bold text-foreground tracking-tight">
           Proximity
         </a>
 
@@ -24,7 +25,7 @@ const Navbar = () => {
             <a
               key={link.href}
               href={link.href}
-              className="text-hero-muted hover:text-hero-foreground transition-colors text-sm font-medium"
+              className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium"
             >
               {link.label}
             </a>
@@ -35,7 +36,7 @@ const Navbar = () => {
         </div>
 
         <button
-          className="md:hidden text-hero-foreground"
+          className="md:hidden text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -48,14 +49,14 @@ const Navbar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-hero border-b border-hero-foreground/10"
+            className="md:hidden bg-card border-b border-border"
           >
             <div className="flex flex-col gap-4 p-6">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-hero-muted hover:text-hero-foreground transition-colors text-sm font-medium"
+                  className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium"
                   onClick={() => setMobileOpen(false)}
                 >
                   {link.label}
