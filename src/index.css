@@ -6,43 +6,42 @@
 
 @layer base {
   :root {
-    --background: 220 20% 97%;
-    --foreground: 222 47% 11%;
+    --background: 220 30% 98%;
+    --foreground: 220 25% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 220 25% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 220 25% 10%;
 
-    --primary: 217 91% 60%;
+    --primary: 217 91% 55%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 220 20% 95%;
-    --secondary-foreground: 222 47% 11%;
+    --secondary-foreground: 220 25% 10%;
 
     --muted: 220 15% 92%;
     --muted-foreground: 220 10% 46%;
 
-    --accent: 170 80% 45%;
+    --accent: 195 90% 48%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 217 91% 60%;
+    --border: 220 15% 90%;
+    --input: 220 15% 90%;
+    --ring: 217 91% 55%;
 
     --radius: 0.75rem;
 
     /* Custom tokens */
-    --hero-bg: 222 47% 8%;
-    --hero-foreground: 220 20% 95%;
-    --hero-muted: 220 15% 65%;
-    --glow: 217 91% 60%;
-    --surface: 0 0% 100%;
-    --surface-elevated: 220 20% 98%;
+    --nav-bg: 220 25% 10%;
+    --nav-foreground: 220 20% 95%;
+    --section-alt: 220 30% 96%;
+    --gradient-start: 217 91% 55%;
+    --gradient-end: 195 90% 48%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -72,14 +71,25 @@
 @layer utilities {
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    background-image: linear-gradient(135deg, hsl(var(--gradient-start)), hsl(var(--gradient-end)));
   }
 
-  .hero-glow {
-    background: radial-gradient(ellipse 60% 50% at 50% 0%, hsl(var(--glow) / 0.15), transparent);
+  .bg-gradient-brand {
+    background-image: linear-gradient(135deg, hsl(var(--gradient-start)), hsl(var(--gradient-end)));
   }
 
-  .glass {
-    @apply bg-white/70 backdrop-blur-xl border border-white/20;
+  .bg-hero-gradient {
+    background: 
+      radial-gradient(ellipse 80% 60% at 50% -10%, hsl(var(--gradient-start) / 0.08), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 50%, hsl(var(--gradient-end) / 0.06), transparent 50%),
+      hsl(var(--background));
+  }
+
+  .bg-section-alt {
+    background-color: hsl(var(--section-alt));
+  }
+
+  .ring-glow {
+    box-shadow: 0 0 40px 8px hsl(var(--gradient-start) / 0.12);
   }
 }
