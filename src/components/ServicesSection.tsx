@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, MapPin, Star, Sparkles, Mail, Target, Check } from "lucide-react";
+import { ArrowRight, MapPin, Star, Sparkles, Mail, Target, Check, Globe } from "lucide-react";
 
 interface Service {
   icon: React.ElementType;
@@ -61,6 +61,19 @@ const services: Service[] = [
       "Citations across 70+ directories and data aggregators",
       "AI search optimization for ChatGPT, Perplexity & Gemini",
       "Social profile syndication (Facebook, Instagram, LinkedIn)",
+    ],
+  },
+  {
+    icon: Globe,
+    tag: "Web Design",
+    title: "High-Converting Websites That Rank",
+    description:
+      "Your website is the engine behind every Google ranking, ad click, and cold email reply. We design fast, mobile-first sites built on a conversion-focused framework — engineered to turn visitors into booked calls and quotes.",
+    bullets: [
+      "Custom mobile-first design optimized for local conversions",
+      "Built-in SEO foundation: schema, speed, and Core Web Vitals",
+      "Lead capture forms, click-to-call, and booking integrations",
+      "Ongoing edits, hosting, and security updates included",
     ],
   },
   {
