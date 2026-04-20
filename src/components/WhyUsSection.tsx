@@ -5,23 +5,23 @@ const reasons = [
   {
     icon: Shield,
     number: "01",
-    title: "Dedicated Support",
+    title: "Dedicated Slack Channel",
     description:
-      "You'll have direct access to our team. Get immediate responses to your questions and never feel left in the dark about your marketing.",
+      "Unlike agencies that disappear after onboarding, you get a dedicated Slack channel with direct access to our team. Immediate responses — never left in the dark about your marketing.",
   },
   {
     icon: MessageSquare,
     number: "02",
     title: "Monthly Strategy Calls",
     description:
-      "We meet with you each month to review performance, discuss strategy adjustments, and ensure your marketing aligns with your business goals.",
+      "We meet with you on video every month to review performance, adjust strategy, and make sure your marketing is aligned with your business goals. Keeps us accountable and your business growing.",
   },
   {
     icon: BarChart3,
     number: "03",
-    title: "Detailed Reporting",
+    title: "Detailed Monthly Reporting",
     description:
-      "Receive monthly reports showing exactly how your marketing dollars are performing. We track leads, rankings, reviews, and ROI so you see real impact.",
+      "Transparent monthly reports showing exactly how your marketing dollars are performing. We track leads, conversions, rankings, and ROI — so you see the real impact on your business.",
   },
 ];
 
