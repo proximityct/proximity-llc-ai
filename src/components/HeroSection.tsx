@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 
-const pillItems = ["Google Business Profile", "Google Ads", "Local SEO", "Cold Email Outreach"];
+const pillItems = ["Google Business Profile", "Google Ads", "Local SEO", "Web Design", "Cold Email Outreach"];
 
 const HeroSection = () => {
   return (
