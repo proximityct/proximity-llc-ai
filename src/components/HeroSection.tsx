@@ -15,13 +15,13 @@ const HeroSection = () => {
           className="max-w-4xl mx-auto text-center"
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground leading-[1.1] tracking-tight mb-6">
-            Get More Customers &{" "}
+            Get More Leads &{" "}
             <span className="text-gradient">Dominate Locally</span>
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-            Proximity is a full-service digital marketing agency that automates your online presence 
-            and fills your pipeline with qualified leads — so you can focus on running your business.
+            Proximity is a full-service local marketing agency that turns Google Search, Google Ads,
+            and AI-powered outreach into a 24/7 lead-generation machine — so you can focus on running your business.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
