@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import Top3Section from "@/components/Top3Section";
 import ServicesSection from "@/components/ServicesSection";
 import ApproachSection from "@/components/ApproachSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
@@ -13,6 +14,7 @@ const Index = () => {
     <main className="min-h-screen">
       <Navbar />
       <HeroSection />
+      <Top3Section />
       <ServicesSection />
       <ApproachSection />
       <HowItWorksSection />
@@ -25,4 +27,5 @@ const Index = () => {
 };
 
 export default Index;
+
 
