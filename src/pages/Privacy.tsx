@@ -70,8 +70,7 @@ const Privacy = () => {
       <h2>10. Contact Us</h2>
       <p>
         Questions about this Privacy Policy? Contact us at{" "}
-        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a> or call{" "}
-        <a href="tel:2034564787">203-456-4787</a>.
+        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>.
       </p>
     </LegalLayout>
   );
