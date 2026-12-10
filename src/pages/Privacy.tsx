@@ -56,7 +56,7 @@ const Privacy = () => {
       <h2>7. Your Rights</h2>
       <p>
         Depending on your jurisdiction, you may have the right to access, correct, delete, or export your personal data. To make a request, email{" "}
-        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>.
+        <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a>.
       </p>
 
       <h2>8. Children's Privacy</h2>
@@ -70,7 +70,7 @@ const Privacy = () => {
       <h2>10. Contact Us</h2>
       <p>
         Questions about this Privacy Policy? Contact us at{" "}
-        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>.
+        <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a>.
       </p>
     </LegalLayout>
   );
