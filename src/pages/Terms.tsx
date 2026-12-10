@@ -44,7 +44,7 @@ const Terms = () => {
       </p>
       <p>
         As an additional universal method, you may always cancel by sending written notice to:{" "}
-        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>
+        <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a>
       </p>
       <p>Cancellation is effective once received and will be processed according to the terms of your Proposal.</p>
 
@@ -77,7 +77,7 @@ const Terms = () => {
         Your signed Proposal always governs service-specific terms, including pricing, deliverables, timelines, cancellation rules, and early termination fees. In any conflict between these Terms and a Proposal, the Proposal controls.
       </p>
       <p>
-        For questions, contact <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>.
+        For questions, contact <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a>.
       </p>
     </LegalLayout>
   );
