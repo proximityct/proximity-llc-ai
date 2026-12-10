@@ -39,11 +39,11 @@ const ContactSection = () => {
 
           <div className="mt-10 flex items-center justify-center">
             <a
-              href="mailto:proximityct@gmail.com"
+              href="mailto:proximityctai@gmail.com"
               className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
             >
               <Mail className="w-5 h-5 text-primary" />
-              <span className="text-sm">proximityct@gmail.com</span>
+              <span className="text-sm">proximityctai@gmail.com</span>
             </a>
           </div>
         </motion.div>
