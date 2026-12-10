@@ -25,7 +25,7 @@ const Fulfillment = () => {
       <h2>Cancellation Policy</h2>
       <p>
         To cancel your services with Proximity LLC, you must provide at least 30 days' notice prior to your next billing cycle. This notice can be submitted via email to{" "}
-        <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a> or through the communication channel established during onboarding. Failure to provide the required notice will result in a full charge for the upcoming month's services.
+        <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a> or through the communication channel established during onboarding. Failure to provide the required notice will result in a full charge for the upcoming month's services.
       </p>
 
       <h2>No Guarantee of Results</h2>
