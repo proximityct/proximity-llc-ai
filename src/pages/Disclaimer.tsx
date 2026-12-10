@@ -98,7 +98,7 @@ const Disclaimer = () => {
       </p>
 
       <p className="text-sm text-muted-foreground pt-8">
-        For questions, contact <a href="mailto:proximityct@gmail.com">proximityct@gmail.com</a>.
+        For questions, contact <a href="mailto:proximityctai@gmail.com">proximityctai@gmail.com</a>.
       </p>
     </LegalLayout>
   );
